@@ -6,7 +6,9 @@ Ghost is a portable productivity hub for Windows that brings together prompts, M
 
 **Windows x64 · Portable · Local data · Customizable interface**
 
-## ⬇️ [Download](https://drive.google.com/file/d/1Cacn3GnYEuoYPIf9Ng4hxIJuEKD9gCE3/view?usp=sharing)
+## ⬇️ [Download Ghost 3.3.0](https://github.com/hashsz/Ghost/raw/main/download/Ghost-Portable-win-x64.zip)
+
+Extract the whole folder and open `ghost.exe`. There is no installer. (ZIP, about 44 MB, Windows x64)
 
 ![Prompts grouped by category](docs/screenshots/prompts.png)
 
@@ -52,13 +54,13 @@ Make the Windows taskbar clear, opaque, blurred or acrylic, with a different loo
 - **Markdown library:** keep your `.md` files ready to reuse.
 - **Clipboard history:** captured text, links and images, according to your preferences. Open it with `Ctrl+L` (configurable).
 - **Applications:** organize programs and use WinGet to search for and install packages.
-- **Tools:** uninstaller with leftover cleanup, wallpaper per monitor and temperature readings in the tray menu.
+- **Tools:** uninstaller with leftover cleanup, wallpaper per monitor and temperature readings in the tray menu (CPU reading is optional and needs administrator permission).
 - **Explorer menu:** "Extract here" and "Compress" on right-click.
 - **Backup and restore:** move or recover your organized content.
 
 ## Portable by design
 
-Extract the folder and open `ghost.exe`. Your data stays on your computer, in the `save` folder next to the app. Ghost can optionally start with Windows.
+Your data stays on your computer, in the `save` folder next to the app. Ghost can optionally start with Windows.
 
 ## Support
 
